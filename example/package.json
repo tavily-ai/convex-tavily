@@ -13,8 +13,8 @@
     "@convex-dev/agent": "^0.6.4",
     "@tavily/convex-tavily": "file:..",
     "ai": "^6.0.238",
-    "convex": "^1.42.3",
-    "convex-helpers": "^0.1.120",
+    "convex": "^1.52.0",
+    "convex-helpers": "^0.1.132",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-markdown": "^10.1.0",
@@ -27,6 +27,6 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^4.7.0",
     "typescript": "~5.8",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   }
 }
